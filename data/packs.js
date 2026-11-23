@@ -7652,6 +7652,1056 @@ window.TRIVIA_PACKS = {
    "n": "The first parade featured live animals from the Central Park Zoo rather than balloons.",
    "src": "claude",
    "added": "2026-11-23"
+  },
+  {
+   "id": "p-ldc8r",
+   "c": "random",
+   "d": 2,
+   "q": "Which of the following is NOT one of Aesop's fables?",
+   "a": "The Fox and the Hound",
+   "w": [
+    "The Fox and the Grapes",
+    "The Tortoise and the Hare",
+    "The Frog and the Ox"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-q1q7oo",
+   "c": "random",
+   "d": 1,
+   "q": "What is the Zodiac symbol for Gemini?",
+   "a": "Twins",
+   "w": [
+    "Fish",
+    "Scales",
+    "Maiden"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1ohuc0i",
+   "c": "random",
+   "d": 1,
+   "q": "In Half-Life, what is the name of the alien that attaches to heads?",
+   "a": "Headcrab",
+   "w": [
+    "Bullsquid",
+    "Vortigaunt",
+    "Facehugger"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1hbypvx",
+   "c": "random",
+   "d": 2,
+   "q": "Which of these Nicktoons were NOT originally a short on Oh Yeah! Cartoons before becoming their own series?",
+   "a": "Danny Phantom",
+   "w": [
+    "ChalkZone",
+    "My Life as a Teenage Robot",
+    "The Fairly OddParents"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1kgyr9o",
+   "c": "random",
+   "d": 2,
+   "q": "What year was Apple Inc. founded?",
+   "a": "1976",
+   "w": [
+    "1978",
+    "1980",
+    "1974"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1yub7pe",
+   "c": "random",
+   "d": 2,
+   "q": "Which essential condiment is also known as Japanese horseradish?",
+   "a": "Wasabi",
+   "w": [
+    "Mentsuyu",
+    "Karashi",
+    "Ponzu"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1m5gang",
+   "c": "random",
+   "d": 2,
+   "q": "When was the Declaration of Independence approved by the Second Continental Congress?",
+   "a": "July 4, 1776",
+   "w": [
+    "May 4, 1776",
+    "June 4, 1776",
+    "July 2, 1776"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-e3nsb9",
+   "c": "random",
+   "d": 2,
+   "q": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?",
+   "a": "One World Trade Center, United States",
+   "w": [
+    "Taipei 101, Taiwan",
+    "Willis Tower, United States",
+    "Jin Mao Tower, China"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-kqrqx1",
+   "c": "random",
+   "d": 2,
+   "q": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+   "a": "Big Mouth Billy Bass",
+   "w": [
+    "Big Billy Bass",
+    "Singing Fish",
+    "Sardeen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-2b0hus",
+   "c": "pop",
+   "d": 3,
+   "q": "What was Humphrey Bogart's middle name?",
+   "a": "DeForest",
+   "w": [
+    "DeWinter",
+    "Steven",
+    "Bryce"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-aw6vmp",
+   "c": "pop",
+   "d": 2,
+   "q": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+   "a": "Harrison Ford",
+   "w": [
+    "Michael J. Fox",
+    "Andy Kaufman",
+    "Arnold Schwarzenegger"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1smiwzm",
+   "c": "pop",
+   "d": 2,
+   "q": "According to the Star Wars lore, what is Han Solo's home planet?",
+   "a": "Corellia",
+   "w": [
+    "Tatooine",
+    "Naboo",
+    "Coruscant"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1v4h819",
+   "c": "pop",
+   "d": 2,
+   "q": "In the Friday The 13th series, what is Jason's mother's first name?",
+   "a": "Pamela",
+   "w": [
+    "Mary",
+    "Christine",
+    "Angeline"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1hlhn8m",
+   "c": "pop",
+   "d": 3,
+   "q": "In the film \"Harry Potter and the Order of The Phoenix\", why was Harry Potter's scream, after Sirius Black died, muted?",
+   "a": "Too Agonizing",
+   "w": [
+    "Too Loud",
+    "Too Harsh",
+    "Too Violent"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-xizwfl",
+   "c": "pop",
+   "d": 2,
+   "q": "Which of the following films was NOT directed by Quentin Tarantino?",
+   "a": "From Dusk till Dawn",
+   "w": [
+    "Jackie Brown",
+    "Pulp Fiction",
+    "Reservoir Dogs"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-pgc09h",
+   "c": "pop",
+   "d": 2,
+   "q": "What year did the movie \"Napoleon Dynamite\" come out?",
+   "a": "2004",
+   "w": [
+    "2002",
+    "2003",
+    "2005"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-v3net",
+   "c": "pop",
+   "d": 3,
+   "q": "In Youtuber Jerma985's 2014 film \"Rat Movie: Mystery of the Mayan Treasure,\" who is the man who tries to steal the Mayan Treasure?",
+   "a": "Dick Dastardly Richards",
+   "w": [
+    "Gabe \"The Glue Man\" Degrossi",
+    "Bootleg Duck Dynasty Byeah Batman",
+    "Demon Lord Zeraxos"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-m1val1",
+   "c": "music",
+   "d": 3,
+   "q": "Which member of the Wu-Tang Clan had only one verse in their debut album Enter the Wu-Tang (36 Chambers)?",
+   "a": "Masta Killa",
+   "w": [
+    "Method Man",
+    "Inspectah Deck",
+    "GZA"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-lmc4s8",
+   "c": "music",
+   "d": 1,
+   "q": "In 2006, which band released their debut album \"A Fever You Can't Sweat Out\"?",
+   "a": "Panic! At the Disco",
+   "w": [
+    "Twenty One Pilots",
+    "My Chemical Romance",
+    "Fall Out Boy"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1h109ve",
+   "c": "music",
+   "d": 2,
+   "q": "When was the Prince album \"Purple Rain\" released?",
+   "a": "1984",
+   "w": [
+    "1979",
+    "1983",
+    "1981"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-gurtny",
+   "c": "music",
+   "d": 1,
+   "q": "Which of the following is an album by punk rock band Anti-Flag?",
+   "a": "For Blood And Empire",
+   "w": [
+    "Infinity On High",
+    "21st Century Breakdown",
+    "No Pads, No Helmets...Just Balls"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-mlsf2l",
+   "c": "music",
+   "d": 2,
+   "q": "Which band had hits in 1975 with the songs, 'One Of These Nights' & 'Lyin Eyes'?",
+   "a": "The Eagles",
+   "w": [
+    "Fools Gold",
+    "The Doobie Brothers",
+    "Fleetwood Mac"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-6ph6it",
+   "c": "music",
+   "d": 2,
+   "q": "Band Aid's 'Do They Know It's Christmas' was recorded to raise awareness of which issue in Ethiopia?",
+   "a": "Famine",
+   "w": [
+    "Human rights violations",
+    "Pollution",
+    "Terrorism"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-192mve4",
+   "c": "music",
+   "d": 1,
+   "q": "Who is the lead singer of Green Day?",
+   "a": "Billie Joe Armstrong",
+   "w": [
+    "Mike Dirnt",
+    "Sean Hughes",
+    "Tré Cool"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1yghjk1",
+   "c": "music",
+   "d": 1,
+   "q": "What collaborative album was released by Kanye West and Jay-Z in 2011?",
+   "a": "Watch the Throne",
+   "w": [
+    "Distant Relatives",
+    "What a Time to be Alive",
+    "Unfinished Business"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1dnnvho",
+   "c": "pop",
+   "d": 3,
+   "q": "In the TV Show \"Donkey Kong Country\", which episode did the song \"Eddie, Let Me Go Back To My Home\" play in?",
+   "a": "It's a Wonderful Life",
+   "w": [
+    "Message In A Bottle Show",
+    "To The Moon Baboon",
+    "Ape-Nesia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1imtzn3",
+   "c": "pop",
+   "d": 1,
+   "q": "In the show \"Futurama\" what is Fry's full name?",
+   "a": "Philip J. Fry",
+   "w": [
+    "Fry J. Philip",
+    "Fry Rodríguez",
+    "Fry Philip"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-vsgcuf",
+   "c": "pop",
+   "d": 3,
+   "q": "Which PBS station was the first station to air \"Monty Python's Flying Circus\" (1969-1974) in the United States?",
+   "a": "KERA (Dallas-Fort Worth)",
+   "w": [
+    "KLCS (Los Angeles)",
+    "WETA (Washington D.C.)",
+    "WNET (New York City)"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1ez818r",
+   "c": "pop",
+   "d": 2,
+   "q": "Who was the first Big Brother US winner to win with a perfect game?",
+   "a": "Dan Gheesling",
+   "w": [
+    "Ian Terry",
+    "Jordan Lloyd",
+    "Rachael Reilly"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-47p7q4",
+   "c": "pop",
+   "d": 1,
+   "q": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+   "a": "Spot",
+   "w": [
+    "Mittens",
+    "Tom",
+    "Kitty"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-dw22ug",
+   "c": "pop",
+   "d": 1,
+   "q": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+   "a": "Seinfeld",
+   "w": [
+    "Frasier",
+    "Becker",
+    "Friends"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-19hk3wa",
+   "c": "pop",
+   "d": 1,
+   "q": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+   "a": "Screech",
+   "w": [
+    "Zack",
+    "Mr. Belding",
+    "A.C. Slater"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-10sjokh",
+   "c": "pop",
+   "d": 1,
+   "q": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+   "a": "Sabrina",
+   "w": [
+    "Hermione",
+    "Dorothy",
+    "Dahlia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-wq6fjc",
+   "c": "sci",
+   "d": 3,
+   "q": "What is the same in Celsius and Fahrenheit?",
+   "a": "-40",
+   "w": [
+    "32",
+    "-39",
+    "-42"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-102aolg",
+   "c": "sci",
+   "d": 1,
+   "q": "Naturally occuring uranium primarily consists of which isotope?",
+   "a": "238",
+   "w": [
+    "235",
+    "239",
+    "233"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-eo492p",
+   "c": "sci",
+   "d": 1,
+   "q": "Which element has the highest melting point?",
+   "a": "Carbon",
+   "w": [
+    "Tungsten",
+    "Platinum",
+    "Osmium"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-86d6ap",
+   "c": "sci",
+   "d": 2,
+   "q": "Approximately how long is a year on Uranus?",
+   "a": "84 Earth years",
+   "w": [
+    "47 Earth years",
+    "62 Earth years",
+    "109 Earth years"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-v05mm6",
+   "c": "sci",
+   "d": 2,
+   "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
+   "a": "The Sonoran Desert",
+   "w": [
+    "The Gobi Desert",
+    "The Yuma Desert",
+    "The Arabian Desert"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-ztl7ag",
+   "c": "sci",
+   "d": 2,
+   "q": "Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?",
+   "a": "Ernest Rutherford",
+   "w": [
+    "Joseph John Thomson",
+    "Archimedes",
+    "Niels Henrik David Bohr"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1iij8k5",
+   "c": "sports",
+   "d": 1,
+   "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+   "a": "7 - 1",
+   "w": [
+    "0 - 1",
+    "3 - 4",
+    "16 - 0"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1mos6ud",
+   "c": "sports",
+   "d": 2,
+   "q": "Which soccer team won the Copa América 2015 Championship ?",
+   "a": "Chile",
+   "w": [
+    "Argentina",
+    "Brazil",
+    "Paraguay"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1rztbr0",
+   "c": "sports",
+   "d": 2,
+   "q": "What is the name of the AHL affiliate of the Toronto Maple Leafs?",
+   "a": "Toronto Marlies",
+   "w": [
+    "Toronto Rock",
+    "Toronto Argonauts",
+    "Toronto Wolfpack"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1sk5ko6",
+   "c": "sports",
+   "d": 1,
+   "q": "How many points did LeBron James score in his first NBA game?",
+   "a": "25",
+   "w": [
+    "19",
+    "69",
+    "41"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-dp3be5",
+   "c": "sports",
+   "d": 2,
+   "q": "What country hosted the 2014 Winter Olympics?",
+   "a": "Russia",
+   "w": [
+    "Canada",
+    "United States",
+    "Germany"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1lizw7d",
+   "c": "sports",
+   "d": 2,
+   "q": "Which darts player has won the most World Championship titles?",
+   "a": "Phil Taylor",
+   "w": [
+    "Michael van Gerwen",
+    "Raymond van Barneveld",
+    "Eric Bristow"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1q3xw9k",
+   "c": "sports",
+   "d": 2,
+   "q": "In what sport does Fanny Chmelar compete for Germany?",
+   "a": "Skiing",
+   "w": [
+    "Swimming",
+    "Showjumping",
+    "Gymnastics"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1stf3cr",
+   "c": "sports",
+   "d": 2,
+   "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+   "a": "India",
+   "w": [
+    "Australia",
+    "Turkey",
+    "Cambodia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-x3lplm",
+   "c": "geo",
+   "d": 2,
+   "q": "The land mass of modern day Turkey is called what?",
+   "a": "Anatolia",
+   "w": [
+    "Ismuth of Ottoma",
+    "Ottoma",
+    "Ismuth of Anatolia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-smi35w",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Estonia?",
+   "a": "Tallinn",
+   "w": [
+    "Helsinki",
+    "Tartu",
+    "Riga"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-rwr1vi",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Chile?",
+   "a": "Santiago",
+   "w": [
+    "Valparaíso",
+    "Copiapó",
+    "Antofagasta"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1spcylw",
+   "c": "geo",
+   "d": 3,
+   "q": "Which of these cities has a 4° East longitude.",
+   "a": "Amsterdam",
+   "w": [
+    "Rio de Janero",
+    "Toronto",
+    "Hong Kong"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1lwnf9n",
+   "c": "geo",
+   "d": 2,
+   "q": "Which two modern-day countries used to be known as the region of Rhodesia between the 1890s and 1980?",
+   "a": "Zambia & Zimbabwe",
+   "w": [
+    "Togo & Benin",
+    "Lesotho & Swaziland",
+    "Rwanda & Burundi"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-wiztrs",
+   "c": "geo",
+   "d": 3,
+   "q": "What is the land connecting North America and South America?",
+   "a": "Isthmus of Panama",
+   "w": [
+    "Isthmus of Suez",
+    "Urals",
+    "Australasia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-dsr33j",
+   "c": "geo",
+   "d": 2,
+   "q": "Bikini Atoll is in which country?",
+   "a": "Marshall Islands",
+   "w": [
+    "Fiji",
+    "Christmas Islands",
+    "Bahamas"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-g2xc0l",
+   "c": "history",
+   "d": 3,
+   "q": "The Hagia Sophia was commissioned by which emperor of the Byzantine Empire?",
+   "a": "Justinian I",
+   "w": [
+    "Constantine IV",
+    "Arcadius",
+    "Theodosius the Great"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-bivsnd",
+   "c": "history",
+   "d": 2,
+   "q": "Which king was killed at the Battle of Bosworth Field in 1485?",
+   "a": "Richard III",
+   "w": [
+    "Edward V",
+    "Henry VII",
+    "James I"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1tnlawv",
+   "c": "history",
+   "d": 2,
+   "q": "What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?",
+   "a": "Californian",
+   "w": [
+    "Carpathia",
+    "Cristol",
+    "Commerce"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1t5795g",
+   "c": "history",
+   "d": 1,
+   "q": "On what street did the 1666 Great Fire of London start?",
+   "a": "Pudding Lane",
+   "w": [
+    "Baker Street",
+    "Houses of Parliament",
+    "St Paul's Cathedral"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1mzpad7",
+   "c": "history",
+   "d": 2,
+   "q": "The Battle of the Somme in World War I took place in which country?",
+   "a": "France",
+   "w": [
+    "Germany",
+    "Italy",
+    "Austria"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-xa0dpy",
+   "c": "history",
+   "d": 1,
+   "q": "The RMS Titanic sunk during her maiden voyage from Southampton, England to which American city?",
+   "a": "New York City",
+   "w": [
+    "Boston",
+    "Philadelphia",
+    "Washington"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-m5o33u",
+   "c": "history",
+   "d": 2,
+   "q": "The Fallingwater House, located in Pennsylvania, was designed by which architect?",
+   "a": "Frank Lloyd Wright",
+   "w": [
+    "Antoni Gaudi",
+    "Frank Gehry",
+    "Le Corbusier"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-z7f9kk",
+   "c": "history",
+   "d": 2,
+   "q": "Which U.S. President was in office when the Gulf War began?",
+   "a": "George H. W. Bush",
+   "w": [
+    "Richard Nixon",
+    "George W. Bush",
+    "Ronald Regan"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-clf5gd",
+   "c": "history",
+   "d": 1,
+   "q": "When is the Ides of March?",
+   "a": "March 15",
+   "w": [
+    "March 14",
+    "March 31",
+    "March 1"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-133g8b2",
+   "c": "sci",
+   "d": 2,
+   "q": "What type of animal is a natterjack?",
+   "a": "Toad",
+   "w": [
+    "Bird",
+    "Fish",
+    "Insect"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-10z01oh",
+   "c": "sci",
+   "d": 2,
+   "q": "What is the name for a male bee that comes from an unfertilized egg?",
+   "a": "Drone",
+   "w": [
+    "Soldier",
+    "Worker",
+    "Male"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1pdc0g5",
+   "c": "sci",
+   "d": 3,
+   "q": "Which of the following is another name for the \"Poecilotheria Metallica Tarantula\"?",
+   "a": "Gooty",
+   "w": [
+    "Hopper",
+    "Silver Stripe",
+    "Woebegone"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1t30xr7",
+   "c": "sci",
+   "d": 2,
+   "q": "What is the name of the family that the domestic cat is a member of?",
+   "a": "Felidae",
+   "w": [
+    "Felinae",
+    "Felis",
+    "Cat"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-1rbftbh",
+   "c": "sci",
+   "d": 1,
+   "q": "What is the name of a rabbit's abode?",
+   "a": "Burrow",
+   "w": [
+    "Nest",
+    "Den",
+    "Dray"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-5tu2nq",
+   "c": "sci",
+   "d": 2,
+   "q": "What does \"hippopotamus\" mean and in what langauge?",
+   "a": "River Horse (Greek)",
+   "w": [
+    "River Horse (Latin)",
+    "Fat Pig (Greek)",
+    "Fat Pig (Latin)"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
+  },
+  {
+   "id": "p-14ay552",
+   "c": "sci",
+   "d": 3,
+   "q": "Unlike on most salamanders, this part of a newt is flat?",
+   "a": "Tail",
+   "w": [
+    "Head",
+    "Teeth",
+    "Feet"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-23"
   }
  ]
 };
