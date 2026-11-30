@@ -9017,6 +9017,876 @@ window.TRIVIA_PACKS = {
    "n": "It recalls oil for one day burning for eight in the rededicated Temple.",
    "src": "claude",
    "added": "2026-11-30"
+  },
+  {
+   "id": "p-1udghyd",
+   "c": "random",
+   "d": 1,
+   "q": "What is the closest planet to our solar system's sun?",
+   "a": "Mercury",
+   "w": [
+    "Mars",
+    "Jupiter",
+    "Earth"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-10x83i1",
+   "c": "random",
+   "d": 1,
+   "q": "In which fast food chain can you order a Jamocha Shake?",
+   "a": "Arby's",
+   "w": [
+    "McDonald's",
+    "Burger King",
+    "Wendy's"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-pu4fb3",
+   "c": "random",
+   "d": 2,
+   "q": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+   "a": "Jumping over an office chair",
+   "w": [
+    "Jumping backwards over a desk",
+    "Standing on his head",
+    "Typing on a keyboard during a handstand"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-a1q04g",
+   "c": "random",
+   "d": 1,
+   "q": "In the English language, what is the name of the \"&\" character?",
+   "a": "Ampersand",
+   "w": [
+    "Eightslash",
+    "And Sign",
+    "Obelus"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1frjowd",
+   "c": "random",
+   "d": 1,
+   "q": "What are Panama hats made out of?",
+   "a": "Straw",
+   "w": [
+    "Silk",
+    "Hemp",
+    "Flax"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1em06dv",
+   "c": "random",
+   "d": 1,
+   "q": "Which of the following nations was NOT a belligerent in World War I?",
+   "a": "Denmark",
+   "w": [
+    "Portugal",
+    "Greece",
+    "Romania"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-y7cwti",
+   "c": "random",
+   "d": 1,
+   "q": "On a dartboard, what number is directly opposite No. 1?",
+   "a": "19",
+   "w": [
+    "20",
+    "12",
+    "15"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-b5p70s",
+   "c": "pop",
+   "d": 3,
+   "q": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+   "a": "Thinking Machines CM-5",
+   "w": [
+    "Cray X-MP",
+    "Cray XK7",
+    "IBM Blue Gene/Q"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-170z23c",
+   "c": "pop",
+   "d": 3,
+   "q": "Which movie did NOT feature the late actor John Candy?",
+   "a": "Ghostbusters",
+   "w": [
+    "Little Shop Of Horrors",
+    "Home Alone",
+    "Planes Trains and Automobiles"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-agvgrv",
+   "c": "pop",
+   "d": 2,
+   "q": "In which 1955 film does Frank Sinatra play Nathan Detroit?",
+   "a": "Guys and Dolls",
+   "w": [
+    "Anchors Aweigh",
+    "From Here to Eternity",
+    "High Society"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1gtkpdh",
+   "c": "pop",
+   "d": 3,
+   "q": "Which actors made up the trio in \"The Good, the Bad, and the Ugly\"?",
+   "a": "Clint Eastwood, Eli Wallach, and Lee Van Cleef",
+   "w": [
+    "Sergio Leone, Ennio Morricone, and Tonino Delli Colli",
+    "Yul Brynner, Steve McQueen, and Charles Bronson",
+    "Aldo Giuffrè, Mario Brega, and Luigi Pistilli"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1qrzbgf",
+   "c": "pop",
+   "d": 3,
+   "q": "What three movies, in order from release date, make up the \"Dollars Trilogy\"?",
+   "a": "\"A Fistful of Dollars\", \"For a Few Dollars More\", \"The Good, the Bad, and the Ugly\"",
+   "w": [
+    "\"The Good, the Bad, and the Ugly\", \"For A Few Dollars More\", \"A Fistful of Dollars\"",
+    "\"For a Few Dollars More\", \"The Good, the Bad, and the Ugly\", \"A Fistful of Dollars\"",
+    "\"For a Few Dollars More\", \"A Fistful of Dollars\", \"The Good, the Bad, and the Ugly\""
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-19ppoa",
+   "c": "pop",
+   "d": 1,
+   "q": "What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?",
+   "a": "Groovy.",
+   "w": [
+    "Gnarly.",
+    "Perfect.",
+    "Nice."
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1nzjxmu",
+   "c": "music",
+   "d": 2,
+   "q": "Where does \"Gasolina\" rapper Daddy Yankee originate from?",
+   "a": "Puerto Rico",
+   "w": [
+    "Cuba",
+    "Mexico",
+    "Spain"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-lf9ng3",
+   "c": "music",
+   "d": 2,
+   "q": "Which band had hits in 1972 with the songs \"Baby I'm A Want You\", \"Everything I Own\" and \"The Guitar Man\"",
+   "a": "Bread",
+   "w": [
+    "America",
+    "Chicago",
+    "Smokie"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1a5nsud",
+   "c": "music",
+   "d": 2,
+   "q": "Which country does the electronic music duo \"The Knife\" originate from?",
+   "a": "Sweden",
+   "w": [
+    "Finland",
+    "Denmark",
+    "Norway"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-owns41",
+   "c": "music",
+   "d": 2,
+   "q": "What album did Gorillaz release in 2017?",
+   "a": "Humanz",
+   "w": [
+    "Plastic Beach",
+    "The Fall",
+    "Demon Days"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-103vyd3",
+   "c": "music",
+   "d": 1,
+   "q": "What 1970's American ballad referred to the 1959 plane crash as the \"the day the music died\"?",
+   "a": "American Pie",
+   "w": [
+    "Kentucky Rain",
+    "I Will Always Love You",
+    "Rock 'n' Roll Suicide"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-16ofaa0",
+   "c": "music",
+   "d": 1,
+   "q": "In what year was Avril Lavigne’s first studio album, “Let Go”, released?",
+   "a": "2002",
+   "w": [
+    "2001",
+    "2004",
+    "2005"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1scy67v",
+   "c": "music",
+   "d": 3,
+   "q": "Which lyric is about Red Hot Chili Peppers frontman Anthony Kiedis?",
+   "a": "\"A rainy Lithuanian / Is dancing as an Indian\"",
+   "w": [
+    "\"Fly away on, my zephyr / I feel it more than ever\"",
+    "\"And I liked the dimple in your chin / Your pale blue eyes\"",
+    "\"You used to be so warm and affectionate...but now you're quick to get into your regret\""
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-v4ijru",
+   "c": "music",
+   "d": 2,
+   "q": "What is Brian May's guitar called?",
+   "a": "Red Special",
+   "w": [
+    "Blue Special",
+    "Green Special",
+    "Yellow Special"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-4b9avp",
+   "c": "music",
+   "d": 3,
+   "q": "This album, now considered to be one of the greatest of all time, was a commercial failure when it was released.",
+   "a": "The Velvet Underground and Nico",
+   "w": [
+    "Abbey Road",
+    "Led Zeppelin IV",
+    "Pet Sounds"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-3qn53",
+   "c": "pop",
+   "d": 2,
+   "q": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+   "a": "Program And Control Man",
+   "w": [
+    "Postgraduate Aplications Centre Man",
+    "Political Action Committee Man",
+    "Physics & Astronomy Classification Man"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-wmb65w",
+   "c": "pop",
+   "d": 2,
+   "q": "Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?",
+   "a": "Mudflap",
+   "w": [
+    "Skids",
+    "Sideswipe",
+    "Ratchet"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-3d9ad0",
+   "c": "pop",
+   "d": 1,
+   "q": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+   "a": "Pathfinder",
+   "w": [
+    "Message In A Bottle",
+    "Someone To Watch Over Me",
+    "Counterpoint"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-ab0gq5",
+   "c": "pop",
+   "d": 2,
+   "q": "In the show \"The Office\" who does Michael Scott eventually end up with?",
+   "a": "Holly Flax",
+   "w": [
+    "Angela Martin",
+    "Jan Levinson",
+    "Pam Beesly"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-7bujn5",
+   "c": "pop",
+   "d": 2,
+   "q": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+   "a": "12",
+   "w": [
+    "11",
+    "13",
+    "15"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-87aojo",
+   "c": "pop",
+   "d": 2,
+   "q": "Which British writer wrote for both Doctor Who and Sherlock?",
+   "a": "Steven Moffatt",
+   "w": [
+    "Phil Ford",
+    "Russell T Davies",
+    "Toby Whithouse"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1r8v2xa",
+   "c": "pop",
+   "d": 2,
+   "q": "Who was the star of the TV series \"24\"?",
+   "a": "Kiefer Sutherland",
+   "w": [
+    "Kevin Bacon",
+    "Hugh Laurie",
+    "Rob Lowe"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1ncmkzs",
+   "c": "pop",
+   "d": 2,
+   "q": "Who composed the theme song for The Simpsons?",
+   "a": "Danny Elfman",
+   "w": [
+    "John Williams",
+    "Hans Zimmer",
+    "Ennio Morricone"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1xf295u",
+   "c": "pop",
+   "d": 2,
+   "q": "In \"Star Trek\", what is the Klingon death ritual?",
+   "a": "Look into sky and yell loudly in mourning.",
+   "w": [
+    "Kiss the jagged forehead before burial.",
+    "Shoot into space in a torpedo casing.",
+    "Split the deceased's earnings between bloodkin."
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-167eaem",
+   "c": "sci",
+   "d": 1,
+   "q": "How many moons does the Earth have?",
+   "a": "1",
+   "w": [
+    "0",
+    "2",
+    "3"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1iobd51",
+   "c": "sci",
+   "d": 2,
+   "q": "A positron is an antiparticle of a what?",
+   "a": "Electron",
+   "w": [
+    "Neutron",
+    "Proton",
+    "Photon"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1eafhwj",
+   "c": "sci",
+   "d": 2,
+   "q": "What is the unit of electrical capacitance?",
+   "a": "Farad",
+   "w": [
+    "Gauss",
+    "Henry",
+    "Watt"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-gof1d5",
+   "c": "sci",
+   "d": 3,
+   "q": "Which country first successfully farm-hatched and raised bluefin tuna in 1979?",
+   "a": "Japan",
+   "w": [
+    "France",
+    "USA",
+    "Philippines"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-q6qouy",
+   "c": "sci",
+   "d": 1,
+   "q": "What animal takes part in Schrödinger's most famous thought experiment?",
+   "a": "Cat",
+   "w": [
+    "Dog",
+    "Bat",
+    "Butterfly"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-kw59bs",
+   "c": "sci",
+   "d": 3,
+   "q": "What common name is given to the medial condition, tibial stress syndrome (MTSS)?",
+   "a": "Shin Splints",
+   "w": [
+    "Tennis Elbow",
+    "Carpal Tunnel",
+    "Housemaid's Knee"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1d2302c",
+   "c": "sports",
+   "d": 1,
+   "q": "Who won the UEFA Champions League in 2016?",
+   "a": "Real Madrid C.F.",
+   "w": [
+    "FC Bayern Munich",
+    "Atletico Madrid",
+    "Manchester City F.C."
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1irrnsd",
+   "c": "sports",
+   "d": 1,
+   "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+   "a": "Leicester City",
+   "w": [
+    "Tottenham Hotspur",
+    "Watford",
+    "Stoke City"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1ij0xpe",
+   "c": "sports",
+   "d": 1,
+   "q": "How many soccer players should be on the field at the same time?",
+   "a": "22",
+   "w": [
+    "20",
+    "24",
+    "26"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-i4ouzx",
+   "c": "sports",
+   "d": 1,
+   "q": "In baseball, how many fouls are an out?",
+   "a": "0",
+   "w": [
+    "5",
+    "3",
+    "2"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1o031vu",
+   "c": "sports",
+   "d": 2,
+   "q": "What was Sir Donald Bradman's batting average in test matches?",
+   "a": "99.94",
+   "w": [
+    "100",
+    "69.51",
+    "44.78"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1a17nkg",
+   "c": "sports",
+   "d": 2,
+   "q": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+   "a": "Jules Bianchi",
+   "w": [
+    "Ayrton Senna",
+    "Ronald Ratzenberger",
+    "Gilles Villeneuve"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-17f0sf5",
+   "c": "geo",
+   "d": 2,
+   "q": "What continent is the country Lesotho in?",
+   "a": "Africa",
+   "w": [
+    "Asia",
+    "South America",
+    "Europe"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-hiqn40",
+   "c": "geo",
+   "d": 1,
+   "q": "Which country features a maple leaf on its flag?",
+   "a": "Canada",
+   "w": [
+    "Mexico",
+    "Brazil",
+    "India"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1amsyp0",
+   "c": "geo",
+   "d": 2,
+   "q": "The formerly East-Prussian city of Königsberg is known as which Russian City today?",
+   "a": "Kaliningrad",
+   "w": [
+    "Kazan",
+    "Kursk",
+    "Krasnodar"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-by40ji",
+   "c": "geo",
+   "d": 2,
+   "q": "How many countries does Spain have a land border with?",
+   "a": "5",
+   "w": [
+    "2",
+    "3",
+    "4"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-14ve8w4",
+   "c": "geo",
+   "d": 1,
+   "q": "On which continent does the Andes mountain range lie?",
+   "a": "South America",
+   "w": [
+    "Europe",
+    "Asia",
+    "Africa"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1lsna1b",
+   "c": "geo",
+   "d": 1,
+   "q": "Which of these African regions does *not* directly border the Democratic Republic of The Congo?",
+   "a": "Sudan",
+   "w": [
+    "Central African Republic",
+    "Tanzania",
+    "Zambia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-3fm436",
+   "c": "history",
+   "d": 3,
+   "q": "Which Australian Prime Minister disappeared in 1967 and was never found?",
+   "a": "Harold Holt",
+   "w": [
+    "Paul Keating",
+    "Edmund Barton",
+    "Scott Morrison"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1brpg57",
+   "c": "history",
+   "d": 3,
+   "q": "What did Albert Einstein win the Nobel Prize for in 1921?",
+   "a": "Photoelectric Effect",
+   "w": [
+    "Relativity",
+    "Wave-Particle Duality",
+    "Zero-Point Energy"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-3doxmx",
+   "c": "history",
+   "d": 1,
+   "q": "When did the Battle of the Somme begin?",
+   "a": "July 1st, 1916",
+   "w": [
+    "August 1st, 1916",
+    "July 2nd, 1916",
+    "June 30th, 1916"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-h6f987",
+   "c": "history",
+   "d": 3,
+   "q": "During the Roman Triumvirate of 42 BCE, what region of the Roman Republic was given to Lepidus?",
+   "a": "Hispania",
+   "w": [
+    "Italia",
+    "Gallia",
+    "Asia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1mv23o7",
+   "c": "history",
+   "d": 2,
+   "q": "Which of his six wives was Henry VIII married to the longest?",
+   "a": "Catherine of Aragon",
+   "w": [
+    "Anne Boleyn",
+    "Jane Seymour",
+    "Catherine Parr"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-1e90809",
+   "c": "history",
+   "d": 3,
+   "q": "The term Luddite originally applied to disgruntled workers in which industry?",
+   "a": "Textile",
+   "w": [
+    "Farming",
+    "Mining",
+    "Ceramics"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-kxred0",
+   "c": "history",
+   "d": 2,
+   "q": "Who was the first Chancellor of a united Germany in 1871?",
+   "a": "Otto Von Bismark",
+   "w": [
+    "Kaiser Wilhelm",
+    "Fredrick the 2nd",
+    "Robert Koch"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-yqbkga",
+   "c": "history",
+   "d": 2,
+   "q": "When did construction of the Suez Canal finish?",
+   "a": "1869",
+   "w": [
+    "1859",
+    "1860",
+    "1850"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "p-13bymit",
+   "c": "sci",
+   "d": 3,
+   "q": "To which biological phylum do all mammals, birds and reptiles belong?",
+   "a": "Chordata",
+   "w": [
+    "Echinodermata",
+    "Annelida",
+    "Placazoa"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-11-30"
   }
  ]
 };
