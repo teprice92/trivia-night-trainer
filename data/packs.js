@@ -10202,6 +10202,921 @@ window.TRIVIA_PACKS = {
    "n": "Copywriter Robert L. May wrote the original story.",
    "src": "claude",
    "added": "2026-12-07"
+  },
+  {
+   "id": "p-1m6gsvq",
+   "c": "random",
+   "d": 1,
+   "q": "Gouda cheese is from which European country?",
+   "a": "The Netherlands",
+   "w": [
+    "Belgium",
+    "Germany",
+    "France"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-13ch20k",
+   "c": "random",
+   "d": 1,
+   "q": "Five dollars is worth how many nickels?",
+   "a": "100",
+   "w": [
+    "50",
+    "25",
+    "69"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1j4fjp2",
+   "c": "random",
+   "d": 1,
+   "q": "According to the nursery rhyme, what fruit did Little Jack Horner pull out of his Christmas pie?",
+   "a": "Plum",
+   "w": [
+    "Apple",
+    "Peach",
+    "Pear"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-u6e8uu",
+   "c": "random",
+   "d": 1,
+   "q": "What is the name of the company in Lethal Company?",
+   "a": "The Company",
+   "w": [
+    "Planet Scrap Co.",
+    "Lethal Robotics",
+    "Gordian Shipping Co."
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-11984ws",
+   "c": "random",
+   "d": 1,
+   "q": "What was the name of Sqiudward's bad painting in the Spongebob episode \"Artist Unknown?\"",
+   "a": "Bold and Brash",
+   "w": [
+    "Squidward en Repose",
+    "Rippy Bits",
+    "Tilted Perspectives"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-pdycgu",
+   "c": "random",
+   "d": 1,
+   "q": "Which of the following presidents is not on Mount Rushmore?",
+   "a": "John F. Kennedy",
+   "w": [
+    "Theodore Roosevelt",
+    "Abraham Lincoln",
+    "Thomas Jefferson"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-g2vchh",
+   "c": "random",
+   "d": 2,
+   "q": "\"Gum arabic\" is a natural gum consisting of the hardened sap of which tree species?",
+   "a": "Acacia",
+   "w": [
+    "Palm",
+    "Ficus",
+    "Eucalyptus"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-qj8xlg",
+   "c": "random",
+   "d": 1,
+   "q": "The file hosting service, \"Google Drive\" was launched on what day?",
+   "a": "April 24, 2012",
+   "w": [
+    "January 12, 2014",
+    "November 14, 2008",
+    "January 20, 2010"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1jagcdv",
+   "c": "pop",
+   "d": 3,
+   "q": "In what year did Clint Eastwood star as Inspector Harry Callahan in the film \"Dirty Harry\"?",
+   "a": "1971",
+   "w": [
+    "1975",
+    "1983",
+    "1969"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1sun371",
+   "c": "pop",
+   "d": 1,
+   "q": "What was the first monster to appear alongside Godzilla?",
+   "a": "Anguirus",
+   "w": [
+    "King Kong",
+    "Mothra",
+    "King Ghidora"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-amvneu",
+   "c": "pop",
+   "d": 2,
+   "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+   "a": "Alan Alda",
+   "w": [
+    "Eddie Murphy",
+    "Alec Baldwin",
+    "Kevin Nealon"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1mtxhdo",
+   "c": "pop",
+   "d": 1,
+   "q": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+   "a": "John Travolta",
+   "w": [
+    "Christoph Waltz",
+    "Harvey Keitel",
+    "Samuel L. Jackson"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-8i287",
+   "c": "pop",
+   "d": 2,
+   "q": "Who played Baron Victor Frankestein in the 1957 Hammer horror film \"The Curse of Frankenstein\"?",
+   "a": "Peter Cushing",
+   "w": [
+    "Boris Karloff",
+    "Vincent Price",
+    "Lon Chaney Jr."
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1lwbv8t",
+   "c": "pop",
+   "d": 3,
+   "q": "Which was the first of Alfred Hitchcock's movies to be filmed in colour?",
+   "a": "Rope",
+   "w": [
+    "Psycho",
+    "Vertigo",
+    "Rebecca"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-10u7onf",
+   "c": "pop",
+   "d": 1,
+   "q": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
+   "a": "Michael Keaton",
+   "w": [
+    "George Clooney",
+    "Val Kilmer",
+    "Adam West"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-tyy5qk",
+   "c": "pop",
+   "d": 2,
+   "q": "Which of the following movies was not based on a book?",
+   "a": "Citizen Kane",
+   "w": [
+    "The Godfather",
+    "Forrest Gump",
+    "Jurassic Park"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-11m7ian",
+   "c": "pop",
+   "d": 1,
+   "q": "Who plays Alice in the Resident Evil movies?",
+   "a": "Milla Jovovich",
+   "w": [
+    "Madison Derpe",
+    "Milla Johnson",
+    "Kim Demp"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-fj81pd",
+   "c": "music",
+   "d": 1,
+   "q": "Which band recorded the album \"Parallel Lines\"?",
+   "a": "Blondie",
+   "w": [
+    "Paramore",
+    "Coldplay",
+    "The Police"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1hehxeu",
+   "c": "music",
+   "d": 2,
+   "q": "What was the first music video to be broadcast on MTV?",
+   "a": "Video Killed the Radio Star",
+   "w": [
+    "Take On Me",
+    "Walk This Way",
+    "Hungry Like the Wolf"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1vh2c35",
+   "c": "music",
+   "d": 2,
+   "q": "What date is referenced in the 1971 song \"September\" by Earth, Wind & Fire?",
+   "a": "21st of September",
+   "w": [
+    "26th of September",
+    "23rd of September",
+    "24th of September"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1jkqh6u",
+   "c": "music",
+   "d": 3,
+   "q": "Which Elton John hit starts with the line \"When are you gonna come down\"?",
+   "a": "Goodbye Yellow Brick Road",
+   "w": [
+    "Rocket Man",
+    "Bennie and the Jets",
+    "Crocodile Rock"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1821150",
+   "c": "music",
+   "d": 1,
+   "q": "When was Gangnam Style uploaded to YouTube?",
+   "a": "2012",
+   "w": [
+    "2013",
+    "2014",
+    "2011"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-of9rkc",
+   "c": "music",
+   "d": 2,
+   "q": "Which song is not by TheFatRat?",
+   "a": "Ascent",
+   "w": [
+    "Monody",
+    "Windfall",
+    "Infinite Power!"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-gn2qmg",
+   "c": "music",
+   "d": 1,
+   "q": "The four strings on a violin are the G string, D string, A string, and...",
+   "a": "E string",
+   "w": [
+    "C string",
+    "B string",
+    "F string"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1rre8zs",
+   "c": "music",
+   "d": 3,
+   "q": "Which of these aliases has NOT been used by electronic musician Aphex Twin?",
+   "a": "Burial",
+   "w": [
+    "Caustic Window",
+    "Bradley Strider",
+    "GAK"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-pab10r",
+   "c": "music",
+   "d": 2,
+   "q": "Who is the vocalist and frontman of rock band \"Guns N' Roses\"?",
+   "a": "Axl Rose",
+   "w": [
+    "Kurt Cobain",
+    "Slash",
+    "Bono"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-tlqf5y",
+   "c": "pop",
+   "d": 2,
+   "q": "Who was the winner of the 2016 WWE Royal Rumble?",
+   "a": "Triple H",
+   "w": [
+    "Roman Reigns",
+    "AJ Styles",
+    "Dean Ambrose"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1srmh81",
+   "c": "pop",
+   "d": 1,
+   "q": "Which of these Bojack Horseman characters is a human?",
+   "a": "Todd Chavez",
+   "w": [
+    "Lennie Turtletaub",
+    "Princess Carolyn",
+    "Tom Jumbo-Grumbo"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1bvek0r",
+   "c": "pop",
+   "d": 2,
+   "q": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+   "a": "Tilly",
+   "w": [
+    "Tom",
+    "Tiny",
+    "None of the Above"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-8p08my",
+   "c": "pop",
+   "d": 2,
+   "q": "Which movie served as the KTMA pilot episode for the show \"Mystery Science Theater 3000\"?",
+   "a": "The Green Slime",
+   "w": [
+    "The Robot Vs. The Aztec Mummy",
+    "The Crawling Eye",
+    "Plan 9 From Outer Space"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-dyfa8m",
+   "c": "pop",
+   "d": 1,
+   "q": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+   "a": "Finders Keepers",
+   "w": [
+    "Double Dare",
+    "Nickelodeon Guts",
+    "Nick Arcade"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1u5qw20",
+   "c": "pop",
+   "d": 2,
+   "q": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+   "a": "2",
+   "w": [
+    "1",
+    "4",
+    "5"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1v7y4ce",
+   "c": "pop",
+   "d": 1,
+   "q": "Which of these Disney shows is classified as an anime?",
+   "a": "Stitch!",
+   "w": [
+    "Cory in the House",
+    "The Emperor's New School",
+    "Hannah Montana"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-kv5ctj",
+   "c": "sci",
+   "d": 2,
+   "q": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
+   "a": "Cardiopulmonary resuscitation",
+   "w": [
+    "Chronic pain relief",
+    "Cancer pain release",
+    "Contraceptive prevalence rate"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1pfhw4b",
+   "c": "sci",
+   "d": 2,
+   "q": "What are human nails made of?",
+   "a": "Keratin",
+   "w": [
+    "Bone",
+    "Chitin",
+    "Calcium"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1wn9nph",
+   "c": "sci",
+   "d": 2,
+   "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+   "a": "Mars",
+   "w": [
+    "Saturn",
+    "Jupiter",
+    "Venus"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1pfbm3",
+   "c": "sci",
+   "d": 1,
+   "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+   "a": "Carbon",
+   "w": [
+    "Nitrogen",
+    "Oxygen",
+    "Hydrogen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-hozri7",
+   "c": "sci",
+   "d": 2,
+   "q": "The Sun consists of mostly which two elements?",
+   "a": "Hydrogen & Helium",
+   "w": [
+    "Hydrogen & Nitrogen",
+    "Carbon & Nitrogen",
+    "Carbon & Helium"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1wd68hi",
+   "c": "sci",
+   "d": 2,
+   "q": "After which Danish city is the 72th element on the periodic table named?",
+   "a": "Copenhagen",
+   "w": [
+    "Odense",
+    "Herning",
+    "Skagen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-cplk53",
+   "c": "sports",
+   "d": 1,
+   "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+   "a": "Quebec City",
+   "w": [
+    "Houston",
+    "Montreal",
+    "New York"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-ovwn2c",
+   "c": "sports",
+   "d": 2,
+   "q": "In what country were the 2014 Winter Olympics held in the town of Sochi?",
+   "a": "Russia",
+   "w": [
+    "South Korea",
+    "Norway",
+    "Canada"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1k0iqv0",
+   "c": "sports",
+   "d": 1,
+   "q": "Which English football club has the nickname 'The Foxes'?",
+   "a": "Leicester City",
+   "w": [
+    "Northampton Town",
+    "Bradford City",
+    "West Bromwich Albion"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1c7zo6k",
+   "c": "sports",
+   "d": 2,
+   "q": "Who was the topscorer for England national football team?",
+   "a": "Wayne Rooney",
+   "w": [
+    "David Beckham",
+    "Steven Gerrard",
+    "Michael Owen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-17jwmos",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Ecuador?",
+   "a": "Quito",
+   "w": [
+    "Bogota",
+    "Santiago",
+    "Santa Fé"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-wbommk",
+   "c": "geo",
+   "d": 2,
+   "q": "Which city is the capital of Switzerland?",
+   "a": "Bern",
+   "w": [
+    "Zürich",
+    "Frankfurt",
+    "Wien"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-5pnfz4",
+   "c": "geo",
+   "d": 2,
+   "q": "The land of Gotland is located in which European country?",
+   "a": "Sweden",
+   "w": [
+    "Denmark",
+    "Norway",
+    "Germany"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-i1nxry",
+   "c": "geo",
+   "d": 1,
+   "q": "What is the largest country, by area, that has only one time zone?",
+   "a": "China",
+   "w": [
+    "Canada",
+    "India",
+    "Russia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-ikpe8h",
+   "c": "geo",
+   "d": 2,
+   "q": "Colchester Overpass, otherwise known as \"Bunny Man Bridge\", is located where?",
+   "a": "Fairfax County, Virginia",
+   "w": [
+    "Medford, Oregon",
+    "Braxton County, Virgina",
+    "Lemon Grove, California"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-nsi3de",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Seychelles?",
+   "a": "Victoria",
+   "w": [
+    "Luanda",
+    "N'Djamena",
+    "Tripoli"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-27002x",
+   "c": "geo",
+   "d": 2,
+   "q": "What was the African nation of Zimbabwe formerly known as?",
+   "a": "Rhodesia",
+   "w": [
+    "Zambia",
+    "Mozambique",
+    "Bulawayo"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1hz4n7d",
+   "c": "geo",
+   "d": 3,
+   "q": "Which is the largest freshwater lake in the world?",
+   "a": "Lake Superior",
+   "w": [
+    "Caspian Sea",
+    "Lake Michigan",
+    "Lake Huron"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-tpaew5",
+   "c": "history",
+   "d": 2,
+   "q": "What nationality was sultan Saladin?",
+   "a": "Kurdish",
+   "w": [
+    "Arab",
+    "Egyptian",
+    "Syrian"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-ul7fza",
+   "c": "history",
+   "d": 2,
+   "q": "Which of these facilities was not present on the Titanic?",
+   "a": "Fainting room",
+   "w": [
+    "Turkish bath",
+    "Kennel",
+    "Squash court"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-10eahwr",
+   "c": "history",
+   "d": 2,
+   "q": "Which of the following years is commonly referred to as the \"Year Without a Summer\"?",
+   "a": "1816",
+   "w": [
+    "1823",
+    "1813",
+    "1808"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-c2ibte",
+   "c": "history",
+   "d": 3,
+   "q": "What was the first recorded object to ever reach space?",
+   "a": "Bumper-WAC",
+   "w": [
+    "American Manhole Cover",
+    "Sputnik I",
+    "Sputnik II"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1jb7d58",
+   "c": "history",
+   "d": 3,
+   "q": "Which of the following physicists did NOT work on the Manhattan project?",
+   "a": "Murray Gell-Mann",
+   "w": [
+    "Richard Feynman",
+    "J. Robert Oppenheimer",
+    "John Von-Neumann"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1vqcyw1",
+   "c": "history",
+   "d": 3,
+   "q": "What was the aim of the \"Umbrella Revolution\" in Hong Kong in 2014?",
+   "a": "Genuine universal suffrage",
+   "w": [
+    "Gaining Independence",
+    "Go back under British Rule",
+    "Lower taxes"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1d4w5qu",
+   "c": "sci",
+   "d": 3,
+   "q": "What is the average amount of chinchillas born into a single litter?",
+   "a": "2-3",
+   "w": [
+    "10-15",
+    "5-8",
+    "15-18"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-fg626x",
+   "c": "sci",
+   "d": 1,
+   "q": "What is Grumpy Cat's real name?",
+   "a": "Tardar Sauce",
+   "w": [
+    "Sauce",
+    "Minnie",
+    "Broccoli"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-1c8n02a",
+   "c": "sci",
+   "d": 1,
+   "q": "Which of these animals are not real?",
+   "a": "Nemean Lion",
+   "w": [
+    "Sea Dragon",
+    "Tasmanian Devil",
+    "Giant Squid"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "p-bw445o",
+   "c": "sci",
+   "d": 2,
+   "q": "What is the scientific name for the \"Polar Bear\"?",
+   "a": "Ursus Maritimus",
+   "w": [
+    "Polar Bear",
+    "Ursus Spelaeus",
+    "Ursus Arctos"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-07"
   }
  ]
 };
