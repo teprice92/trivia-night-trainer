@@ -11747,6 +11747,921 @@ window.TRIVIA_PACKS = {
    "n": "It runs until 1 January and was created in 1966.",
    "src": "claude",
    "added": "2026-12-21"
+  },
+  {
+   "id": "p-1x3w64d",
+   "c": "random",
+   "d": 1,
+   "q": "What element has the chemical symbol Kr?",
+   "a": "Krypton",
+   "w": [
+    "Kerosine",
+    "Kineticium",
+    "Curium"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-15rn0v9",
+   "c": "random",
+   "d": 3,
+   "q": "Before the 19th Century, the \"Living Room\" was originally called the...",
+   "a": "Parlor",
+   "w": [
+    "Open Room",
+    "Sitting Room",
+    "Loft"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-o25dqt",
+   "c": "random",
+   "d": 1,
+   "q": "In \"Shrek\", what comedic actor voices Donkey?",
+   "a": "Eddie Murphy",
+   "w": [
+    "Chris Rock",
+    "Richard Pryor",
+    "Bernie Mac"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-b9iw0r",
+   "c": "random",
+   "d": 2,
+   "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
+   "a": "Bullfighting",
+   "w": [
+    "Fiestas",
+    "Flamenco",
+    "Mariachi"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-yoqvrr",
+   "c": "random",
+   "d": 2,
+   "q": "Coleslaw originated from which European country?",
+   "a": "The Netherlands",
+   "w": [
+    "United Kingdom",
+    "Denmark",
+    "Germany"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1hapifa",
+   "c": "random",
+   "d": 1,
+   "q": "Which is the second largest native language spoken in Spain by numbers of speakers?",
+   "a": "Catalan",
+   "w": [
+    "Portuguese",
+    "Spanish",
+    "French"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-10c90ek",
+   "c": "random",
+   "d": 2,
+   "q": "In the Morse code, which letter is indicated by 3 dots?",
+   "a": "S",
+   "w": [
+    "O",
+    "A",
+    "C"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1eg2gco",
+   "c": "random",
+   "d": 2,
+   "q": "What is the unit of currency in Laos?",
+   "a": "Kip",
+   "w": [
+    "Ruble",
+    "Konra",
+    "Dollar"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-v6gfr1",
+   "c": "random",
+   "d": 2,
+   "q": "Which month is Black History Month in the US?",
+   "a": "February",
+   "w": [
+    "May",
+    "November",
+    "August"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-olmq9r",
+   "c": "pop",
+   "d": 2,
+   "q": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+   "a": "Jean-Claude Van Damme",
+   "w": [
+    "Chuck Norris",
+    "Steven Seagal",
+    "Scott Adkins"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-a8n5xc",
+   "c": "pop",
+   "d": 2,
+   "q": "Who voiced the character Draco in the 1996 movie 'DragonHeart'?",
+   "a": "Sean Connery",
+   "w": [
+    "Dennis Quaid",
+    "Pete Postlethwaite",
+    "Brian Thompson"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-nx755u",
+   "c": "pop",
+   "d": 2,
+   "q": "Which movie sequel had improved box office results compared to its original film?",
+   "a": "Toy Story 2",
+   "w": [
+    "Sin City: A Dame to Kill For",
+    "Speed 2: Cruise Control",
+    "Son of the Mask"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-11yp5ds",
+   "c": "pop",
+   "d": 3,
+   "q": "How old was Laurence Fishburne when Francis Ford Coppola cast him in Apocalypse Now (1979)?",
+   "a": "14",
+   "w": [
+    "16",
+    "18",
+    "20"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-pea46q",
+   "c": "pop",
+   "d": 2,
+   "q": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+   "a": "Rabbits",
+   "w": [
+    "Dogs",
+    "Rats",
+    "Bats"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-khv59z",
+   "c": "pop",
+   "d": 2,
+   "q": "In the 1994 movie \"Speed\", what is the minimum speed the bus must go to prevent to bomb from exploding?",
+   "a": "50 mph",
+   "w": [
+    "60 mph",
+    "40 mph",
+    "70 mph"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-3furn",
+   "c": "pop",
+   "d": 1,
+   "q": "Who played the female lead in the 1933 film \"King Kong\"?",
+   "a": "Fay Wray",
+   "w": [
+    "Jean Harlow",
+    "Vivien Leigh",
+    "Mae West"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1tmpy9q",
+   "c": "pop",
+   "d": 2,
+   "q": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+   "a": "Human Torch",
+   "w": [
+    "Cyclops",
+    "Iceman",
+    "Daredevil"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-r34yxz",
+   "c": "music",
+   "d": 1,
+   "q": "\"The Singing Cowboy\" Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
+   "a": "White Christmas",
+   "w": [
+    "Frosty the Snowman",
+    "Rudolph the Red-Nosed Reindeer",
+    "Here Comes Santa Claus"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-6dl6lf",
+   "c": "music",
+   "d": 2,
+   "q": "In music theory, how many notes are in a seventh chord?",
+   "a": "4",
+   "w": [
+    "3",
+    "7",
+    "2"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1nk7a5u",
+   "c": "music",
+   "d": 2,
+   "q": "'I'm never gonna dance again, guilty feet have got no rhythm' were lyrics from which Wham! hit single?",
+   "a": "Careless Whisper",
+   "w": [
+    "Wake Me Up Before You Go-Go",
+    "Last Christmas",
+    "Everything She Wants"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-2fj2a6",
+   "c": "music",
+   "d": 1,
+   "q": "Which singer was featured in Jack Ü (Skrillex & Diplo)'s 2015 song 'Where Are Ü Now'?",
+   "a": "Justin Bieber",
+   "w": [
+    "Selena Gomez",
+    "Ellie Goulding",
+    "The Weeknd"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1357ut6",
+   "c": "music",
+   "d": 2,
+   "q": "Who sang backup vocals on Rockwell's hit 1984 single 'Somebody's Watching Me'?",
+   "a": "Michael Jackson",
+   "w": [
+    "Paul McCartney",
+    "Elton John",
+    "Prince"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1qnaf27",
+   "c": "music",
+   "d": 3,
+   "q": "Which British band won the first edition of the Brit Awards in 1977?",
+   "a": "The Beatles",
+   "w": [
+    "Pink Floyd",
+    "The Rolling Stones",
+    "The Who"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-10fl0vz",
+   "c": "music",
+   "d": 1,
+   "q": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
+   "a": "60's",
+   "w": [
+    "50's",
+    "40's",
+    "30's"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1htfzsm",
+   "c": "music",
+   "d": 2,
+   "q": "Who is the lead singer of The Lumineers?",
+   "a": "Wesley Schultz",
+   "w": [
+    "Jeremiah Fraites",
+    "Jay Van Dyke",
+    "Neyla Pekarek"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1stulbt",
+   "c": "music",
+   "d": 2,
+   "q": "Who had a 1976 hit with the song 'You Make Me Feel Like Dancing'?",
+   "a": "Leo Sayer",
+   "w": [
+    "Elton John",
+    "Billy Joel",
+    "Andy Gibb"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-12hns9v",
+   "c": "music",
+   "d": 1,
+   "q": "The Rush song \"YYZ\" derives its name from the IATA aiport identification code for which city?",
+   "a": "Toronto",
+   "w": [
+    "Vancouver",
+    "Ottawa",
+    "Calgary"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1nplfh1",
+   "c": "pop",
+   "d": 2,
+   "q": "Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?",
+   "a": "Glenn Howerton",
+   "w": [
+    "Rob McElhenney",
+    "Charlie Day",
+    "Danny DeVito"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-16at6po",
+   "c": "pop",
+   "d": 3,
+   "q": "What is the Klingon's afterlife called?",
+   "a": "Sto-vo-kor",
+   "w": [
+    "Valhalla",
+    "Karon'gahk",
+    "New Jersey"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-f7agcl",
+   "c": "pop",
+   "d": 1,
+   "q": "Which of the following won the first season of American Idol in 2002?",
+   "a": "Kelly Clarkson",
+   "w": [
+    "Justin Guarini",
+    "Ruben Studdard",
+    "Chris Daughtry"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1ueewpa",
+   "c": "sci",
+   "d": 2,
+   "q": "Which of the following is the male pollen-producing reproductive part of a flower?",
+   "a": "Stamen",
+   "w": [
+    "Sepal",
+    "Pistil",
+    "Petal"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-g41mqt",
+   "c": "sci",
+   "d": 3,
+   "q": "What genetic disease is caused by having an extra Y chromosome (XYY)?",
+   "a": "Jacob's Syndrome",
+   "w": [
+    "Klinefelter's Syndrome",
+    "Turner's Syndrome",
+    "Down Syndrome"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1c5h0v0",
+   "c": "sci",
+   "d": 3,
+   "q": "What does the term \"isolation\" refer to in microbiology?",
+   "a": "The separation of a strain from a natural, mixed population of living microbes",
+   "w": [
+    "A lack of nutrition in microenviroments",
+    "The nitrogen level in soil",
+    "Testing effects of certain microorganisms in an isolated enviroments, such as caves"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1pwb48m",
+   "c": "sci",
+   "d": 2,
+   "q": "Deionized water is water with which of the following removed?",
+   "a": "Iron",
+   "w": [
+    "Oxygen",
+    "Hydrogen",
+    "Uncharged atoms"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-y4sf6",
+   "c": "sci",
+   "d": 3,
+   "q": "In physics, conservation of energy and conservation of momentum are both consequences of which of the following?",
+   "a": "Noether's Theorem",
+   "w": [
+    "Bell's Theorem",
+    "Wick's Theorem",
+    "Carnot's Theorem"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-m565fg",
+   "c": "sci",
+   "d": 3,
+   "q": "What is the most potent toxin known?",
+   "a": "Botulinum toxin",
+   "w": [
+    "Ricin",
+    "Cyanide",
+    "Asbestos"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1u3ss1r",
+   "c": "sports",
+   "d": 2,
+   "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+   "a": "Italian Grand Prix",
+   "w": [
+    "Japanese Grand Prix",
+    "Monaco Grand Prix",
+    "Brazilian Grand Prix"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-ut1p4u",
+   "c": "sports",
+   "d": 1,
+   "q": "What year did the New Orleans Saints win the Super Bowl?",
+   "a": "2010",
+   "w": [
+    "2008",
+    "2009",
+    "2011"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1xvv10y",
+   "c": "sports",
+   "d": 2,
+   "q": "What year was hockey legend Wayne Gretzky born?",
+   "a": "1961",
+   "w": [
+    "1965",
+    "1959",
+    "1963"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-5k582w",
+   "c": "sports",
+   "d": 1,
+   "q": "Who won the 2017 Formula One World Drivers' Championship?",
+   "a": "Lewis Hamilton",
+   "w": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Max Verstappen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-idst5f",
+   "c": "sports",
+   "d": 2,
+   "q": "How many French Open's did Björn Borg win?",
+   "a": "6",
+   "w": [
+    "4",
+    "9",
+    "2"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1idytva",
+   "c": "sports",
+   "d": 2,
+   "q": "Who has played the most tournaments on the Brazilian national soccer team?",
+   "a": "Cafu",
+   "w": [
+    "Ronaldo",
+    "Kaká",
+    "Roberto Carlos"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1nh08jl",
+   "c": "sports",
+   "d": 2,
+   "q": "Josh Mansour is part of what NRL team?",
+   "a": "Penrith Panthers",
+   "w": [
+    "Melbourne Storm",
+    "Sydney Roosters",
+    "North Queensland Cowboys"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1wdzb2v",
+   "c": "sports",
+   "d": 2,
+   "q": "Which portuguese island is soccer player Cristiano Ronaldo from?",
+   "a": "Madeira",
+   "w": [
+    "Terceira",
+    "Santa Maria",
+    "Porto Santo"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-bbkb0d",
+   "c": "geo",
+   "d": 3,
+   "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+   "a": "Anglesey",
+   "w": [
+    "Pembrokeshire",
+    "Wrexham",
+    "Bridgend"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1kzuw6x",
+   "c": "geo",
+   "d": 2,
+   "q": "Where are the Nazca Lines located?",
+   "a": "Peru",
+   "w": [
+    "Brazil",
+    "Colombia",
+    "Ecuador"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-qa8i2f",
+   "c": "geo",
+   "d": 1,
+   "q": "What is the Capital of the United States?",
+   "a": "Washington, D.C.",
+   "w": [
+    "Los Angelas, CA",
+    "New York City, NY",
+    "Houston, TX"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-vltep2",
+   "c": "geo",
+   "d": 3,
+   "q": "What is the capital of Burkina Faso?",
+   "a": "Ouagadougou",
+   "w": [
+    "Yaoundé",
+    "Yamoussoukro",
+    "Abidjan"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-fowc2p",
+   "c": "geo",
+   "d": 2,
+   "q": "What are the four corner states of the US?",
+   "a": "Utah, Colorado, Arizona, New Mexico",
+   "w": [
+    "Oregon, Idaho, Nevada, Utah",
+    "Kansas, Oklahoma, Arkansas, Louisiana",
+    "South Dakota, Minnesota, Nebraska, Iowa"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-pndihm",
+   "c": "geo",
+   "d": 2,
+   "q": "How tall is One World Trade Center in New York City?",
+   "a": "1,776 ft",
+   "w": [
+    "1,888 ft",
+    "1,225 ft",
+    "1,960 ft"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-jo3ed5",
+   "c": "geo",
+   "d": 2,
+   "q": "In which English county is the city of Portsmouth?",
+   "a": "Hampshire",
+   "w": [
+    "Oxfordshire",
+    "Buckinghamshire",
+    "Surrey"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1newajr",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Cyprus?",
+   "a": "Nicosia",
+   "w": [
+    "Paphos",
+    "Limassol",
+    "Larnaca"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-lgc9ht",
+   "c": "history",
+   "d": 1,
+   "q": "Which country was Josef Stalin born in?",
+   "a": "Georgia",
+   "w": [
+    "Russia",
+    "Germany",
+    "Poland"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-810lqa",
+   "c": "history",
+   "d": 2,
+   "q": "Who was the main developer of the Suez Canal?",
+   "a": "Ferdinand de Lesseps",
+   "w": [
+    "Louis-Eugène Cavaignac",
+    "John Milton",
+    "Johann Lukas von Hildebrandt"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1jvt7dv",
+   "c": "history",
+   "d": 2,
+   "q": "When did Norway become free from Sweden?",
+   "a": "1905",
+   "w": [
+    "1925",
+    "1814",
+    "1834"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1gp9l3u",
+   "c": "history",
+   "d": 2,
+   "q": "The United States Army Air Corps became the United States Air Force on what date?",
+   "a": "September 18, 1947",
+   "w": [
+    "December 14, 1946",
+    "October 27, 1945",
+    "November 08, 1944"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-1vv6i1b",
+   "c": "history",
+   "d": 2,
+   "q": "Who famously coined the phrase \"I think, therefore I am\"?",
+   "a": "Descartes",
+   "w": [
+    "Plato",
+    "Aristotle",
+    "Shakespeare"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-k83ocx",
+   "c": "history",
+   "d": 1,
+   "q": "Which of the following was Brazil was a former colony under?",
+   "a": "Portugal",
+   "w": [
+    "Spain",
+    "The Netherlands",
+    "France"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-gi8una",
+   "c": "history",
+   "d": 1,
+   "q": "Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?",
+   "a": "Great Wall of China",
+   "w": [
+    "Great Pyramid of Giza",
+    "Colossus of Rhodes",
+    "Hanging Gardens of Babylon"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-l7mkpk",
+   "c": "history",
+   "d": 2,
+   "q": "What year was the Italian firearms manufacturer Beretta founded?",
+   "a": "1526",
+   "w": [
+    "1776",
+    "1923",
+    "1998"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "p-603dhz",
+   "c": "sci",
+   "d": 2,
+   "q": "What is the collective noun for rats?",
+   "a": "Mischief",
+   "w": [
+    "Pack",
+    "Race",
+    "Drift"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-21"
   }
  ]
 };
