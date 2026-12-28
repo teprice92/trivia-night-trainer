@@ -12977,6 +12977,936 @@ window.TRIVIA_PACKS = {
    "n": "2026 was the Year of the Horse.",
    "src": "claude",
    "added": "2026-12-28"
+  },
+  {
+   "id": "p-na1wbe",
+   "c": "random",
+   "d": 1,
+   "q": "What was the name of the WWF professional wrestling tag team made up of the wrestlers Ax and Smash?",
+   "a": "Demolition",
+   "w": [
+    "The Dream Team",
+    "The Bushwhackers",
+    "The British Bulldogs"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-4968e4",
+   "c": "random",
+   "d": 2,
+   "q": "What is the Portuguese word for \"Brazil\"?",
+   "a": "Brasil",
+   "w": [
+    "Brazil",
+    "Brasilia",
+    "Brasíl"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-kmj69s",
+   "c": "random",
+   "d": 1,
+   "q": "What is the currency of India and Pakistan as well as a few other Asian countries?",
+   "a": "Rupee",
+   "w": [
+    "Riyal",
+    "Peso",
+    "Dinar"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-14zyu71",
+   "c": "random",
+   "d": 2,
+   "q": "What is the star sign of someone born on Valentines day?",
+   "a": "Aquarius",
+   "w": [
+    "Pisces",
+    "Capricorn",
+    "Scorpio"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-6025gs",
+   "c": "random",
+   "d": 3,
+   "q": "Originally another word for poppy, coquelicot is a shade of what?",
+   "a": "Red",
+   "w": [
+    "Green",
+    "Blue",
+    "Pink"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-hjgjhs",
+   "c": "random",
+   "d": 1,
+   "q": "In what year did Canada stop producing the penny?",
+   "a": "2012",
+   "w": [
+    "2013",
+    "2011",
+    "2010"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-17frhaf",
+   "c": "random",
+   "d": 1,
+   "q": "What is the name of the poker hand containing three of a kind and a pair?",
+   "a": "Full House",
+   "w": [
+    "Flush",
+    "Straight",
+    "High card"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-uqypwt",
+   "c": "random",
+   "d": 1,
+   "q": "What is the name of the alcoholic beverage made from potatoes or grains that originates from Poland and Russia?",
+   "a": "Vodka",
+   "w": [
+    "Absinthe",
+    "Rum",
+    "Sake"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1rldzjo",
+   "c": "random",
+   "d": 3,
+   "q": "\"Nephelococcygia\" is the practice of doing what?",
+   "a": "Finding shapes in clouds",
+   "w": [
+    "Sleeping with your eyes open",
+    "Breaking glass with your voice",
+    "Swimming in freezing water"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-bqn403",
+   "c": "pop",
+   "d": 1,
+   "q": "Which year was the first official Youtube Rewind released?",
+   "a": "2010",
+   "w": [
+    "2012",
+    "2011",
+    "2013"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-3fzmcx",
+   "c": "pop",
+   "d": 2,
+   "q": "In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?",
+   "a": "Jackie Earle Haley",
+   "w": [
+    "Tyler Mane",
+    "Derek Mears",
+    "Gunnar Hansen"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1oivqgp",
+   "c": "pop",
+   "d": 2,
+   "q": "Who plays \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
+   "a": "Christian Bale",
+   "w": [
+    "Michael Caine",
+    "Ron Dean",
+    "Heath Ledger"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-b575g8",
+   "c": "pop",
+   "d": 1,
+   "q": "In the movie \"Cast Away\" the main protagonist's best friend while on the island is named",
+   "a": "Wilson",
+   "w": [
+    "Carson",
+    "Jackson",
+    "Willy"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-crkzb9",
+   "c": "pop",
+   "d": 2,
+   "q": "Which of the following is NOT a quote from the 1942 film Casablanca?",
+   "a": "\"Frankly, my dear, I don't give a damn.\"",
+   "w": [
+    "\"Here's lookin' at you, kid.\"",
+    "“Of all the gin joints, in all the towns, in all the world, she walks into mine…”",
+    "\"Round up the usual suspects.\""
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-b8kxnd",
+   "c": "pop",
+   "d": 2,
+   "q": "Which 90's comedy cult classic features cameos appearances from Meat Loaf, Alice Cooper and Chris Farley?",
+   "a": "Wayne's World",
+   "w": [
+    "Bill & Ted's Excellent Adventure",
+    "Dumb and Dumber",
+    "Austin Powers: International Man of Mystery"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1sbsv2k",
+   "c": "pop",
+   "d": 2,
+   "q": "Who plays the Nemesis in the Resident Evil movies?",
+   "a": "Matthew Taylor",
+   "w": [
+    "Jason Dip",
+    "Eric Mabius",
+    "Jimmy Matts"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1ubonvc",
+   "c": "pop",
+   "d": 2,
+   "q": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+   "a": "1997",
+   "w": [
+    "1996",
+    "1998",
+    "1999"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-3cp5pk",
+   "c": "music",
+   "d": 2,
+   "q": "African-American performer Sammy Davis Jr. was known for losing which part of his body in a car accident?",
+   "a": "Left Eye",
+   "w": [
+    "Right Ear",
+    "Right Middle Finger",
+    "Nose"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-us3kr2",
+   "c": "music",
+   "d": 2,
+   "q": "Who was the guitarist in the band \"The Doors\"?",
+   "a": "Robby Krieger",
+   "w": [
+    "Eric Clapton",
+    "John Densmore",
+    "Jimi Hendrix"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1fujz33",
+   "c": "music",
+   "d": 1,
+   "q": "Which English guitarist has the nickname \"Slowhand\"?",
+   "a": "Eric Clapton",
+   "w": [
+    "Mark Knopfler",
+    "Jeff Beck",
+    "Jimmy Page"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-ao9r0v",
+   "c": "music",
+   "d": 3,
+   "q": "The key of sharps does the key of G# minor contain?",
+   "a": "5",
+   "w": [
+    "3",
+    "7",
+    "0"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1q7xt3l",
+   "c": "music",
+   "d": 2,
+   "q": "Pearl Jam was originally named after which sports figure?",
+   "a": "Mookie Blaylock",
+   "w": [
+    "Oil Can Boyd",
+    "Danger Fourpence",
+    "Blue Moon Odom"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-bpfeuv",
+   "c": "music",
+   "d": 1,
+   "q": "Brian May was the guitarist for which band?",
+   "a": "Queen",
+   "w": [
+    "Pink Floyd",
+    "Rolling Stones",
+    "The Doors"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-7rs4zl",
+   "c": "music",
+   "d": 2,
+   "q": "What French artist/band is known for playing on the midi instrument \"Launchpad\"?",
+   "a": "Madeon",
+   "w": [
+    "Daft Punk",
+    "Disclosure",
+    "David Guetta"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1njx42e",
+   "c": "pop",
+   "d": 1,
+   "q": "Guy's Grocery Games is hosted by which presenter?",
+   "a": "Guy Fieri",
+   "w": [
+    "Guy Martin",
+    "Guy Ritchie",
+    "Ainsley Harriott"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1lu7eog",
+   "c": "pop",
+   "d": 2,
+   "q": "What year did the television company BBC officially launch the channel BBC One?",
+   "a": "1936",
+   "w": [
+    "1948",
+    "1932",
+    "1955"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1tp5z7j",
+   "c": "pop",
+   "d": 1,
+   "q": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+   "a": "Essos",
+   "w": [
+    "Easteros",
+    "Westereast",
+    "Esuntos"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1vdrafh",
+   "c": "pop",
+   "d": 3,
+   "q": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+   "a": "Amanda Barrie",
+   "w": [
+    "Sue Nicholls",
+    "Violet Carson",
+    "Jean Alexander"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-x7sakg",
+   "c": "pop",
+   "d": 2,
+   "q": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+   "a": "Matthew \"Rickety Cricket\" Mara",
+   "w": [
+    "Colin the Thief",
+    "Ben the Soldier",
+    "Kevin Gallagher aka Lil' Kevin"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1kxfnku",
+   "c": "pop",
+   "d": 2,
+   "q": "Which actor was not a major character in TV Show Freaks and Geeks?",
+   "a": "Jonah Hill",
+   "w": [
+    "Jason Segel",
+    "Seth Rogen",
+    "James Franco"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-5921i6",
+   "c": "sci",
+   "d": 2,
+   "q": "Which portion of the Marijuana plant produces the psychoactive substance known as THC?",
+   "a": "Female Flower",
+   "w": [
+    "Leaves",
+    "Male Flower",
+    "Root Ball"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-82p8va",
+   "c": "sci",
+   "d": 3,
+   "q": "Which of the following is the term for \"surgical complications resulting from surgical sponges left inside the patient's body?",
+   "a": "Gossypiboma",
+   "w": [
+    "Gongoozler",
+    "Jentacular",
+    "Meupareunia"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1oong5n",
+   "c": "sci",
+   "d": 2,
+   "q": "Myopia is the scientific term for which condition?",
+   "a": "Shortsightedness",
+   "w": [
+    "Farsightedness",
+    "Double Vision",
+    "Clouded Vision"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-k5irsh",
+   "c": "sci",
+   "d": 3,
+   "q": "The Western Lowland Gorilla is scientifically know as?",
+   "a": "Gorilla Gorilla Gorilla",
+   "w": [
+    "Gorilla Gorilla Diehli",
+    "Gorilla Beringei Graueri",
+    "Gorilla Beringei Beringei"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1a1382n",
+   "c": "sci",
+   "d": 2,
+   "q": "Which of the following spacecraft never touched the moon?",
+   "a": "Mariner 4",
+   "w": [
+    "Apollo 11",
+    "Luna 2",
+    "SMART-1"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-emg32",
+   "c": "sports",
+   "d": 1,
+   "q": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+   "a": "1-7",
+   "w": [
+    "1-5",
+    "1-6",
+    "2-6"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1yht1iq",
+   "c": "sports",
+   "d": 3,
+   "q": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?",
+   "a": "Ole Gunnar Solskjær",
+   "w": [
+    "Dwight Yorke",
+    "Andy Cole",
+    "David Beckham"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1nn65g2",
+   "c": "sports",
+   "d": 2,
+   "q": "Which player has scored the most goals in the England Premier League (EPL)?",
+   "a": "Alan Shearer",
+   "w": [
+    "Wayne Rooney",
+    "Lionel Messi",
+    "Didier Drogba"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1dyufnm",
+   "c": "sports",
+   "d": 2,
+   "q": "The song \"Three Lions\" by the Lightning Seeds was made for which major football event in 1996?",
+   "a": "European Championships",
+   "w": [
+    "World Cup",
+    "Champions League",
+    "Confederations Cup"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-s2lmyu",
+   "c": "sports",
+   "d": 2,
+   "q": "Which car manufacturer won the 2017 24 Hours of Le Mans?",
+   "a": "Porsche",
+   "w": [
+    "Toyota",
+    "Audi",
+    "Chevrolet"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-8f8nex",
+   "c": "sports",
+   "d": 2,
+   "q": "A stimpmeter measures the speed of a ball over what surface?",
+   "a": "Golf Putting Green",
+   "w": [
+    "Football Pitch",
+    "Cricket Outfield",
+    "Pinball Table"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-mje4td",
+   "c": "sports",
+   "d": 2,
+   "q": "Who won the 2015 College Football Playoff (CFP) National Championship?",
+   "a": "Ohio State Buckeyes",
+   "w": [
+    "Alabama Crimson Tide",
+    "Clemson Tigers",
+    "Wisconsin Badgers"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1q7i5tf",
+   "c": "sports",
+   "d": 3,
+   "q": "Which female player won the gold medal of table tennis singles in 2016 Olympics Games?",
+   "a": "DING Ning (China)",
+   "w": [
+    "LI Xiaoxia (China)",
+    "Ai FUKUHARA (Japan)",
+    "Song KIM (North Korea)"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-t2ah23",
+   "c": "sports",
+   "d": 2,
+   "q": "How many scoring zones are there on a conventional dart board?",
+   "a": "82",
+   "w": [
+    "62",
+    "42",
+    "102"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1m0uskx",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the only country in the world with a flag that doesn't have four right angles?",
+   "a": "Nepal",
+   "w": [
+    "Panama",
+    "Angola",
+    "Egypt"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1dx7vtj",
+   "c": "geo",
+   "d": 3,
+   "q": "Which river was dammed to create Gatun Lake and the Panama Canal?",
+   "a": "Chagres River",
+   "w": [
+    "Tuira River",
+    "Chucunaque River",
+    "Chepo River"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-qn7oel",
+   "c": "geo",
+   "d": 2,
+   "q": "What is the capital of Slovakia?",
+   "a": "Bratislava",
+   "w": [
+    "Sofia",
+    "Ljubljana",
+    "Sarajevo"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-ap42da",
+   "c": "geo",
+   "d": 1,
+   "q": "How many time zones does China have?",
+   "a": "1",
+   "w": [
+    "3",
+    "4",
+    "2"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-10yrriq",
+   "c": "geo",
+   "d": 2,
+   "q": "How many rivers are in Saudi Arabia?",
+   "a": "0",
+   "w": [
+    "1",
+    "2",
+    "3"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-6koezb",
+   "c": "geo",
+   "d": 3,
+   "q": "Into which basin does the Jordan River flow into?",
+   "a": "Dead Sea",
+   "w": [
+    "Aral Sea",
+    "Caspian Sea",
+    "Salton Sea"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1mbdbmy",
+   "c": "geo",
+   "d": 1,
+   "q": "The country of Belize borders which country?",
+   "a": "Guatemala",
+   "w": [
+    "Laos",
+    "Perú",
+    "Kenya"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1fv7wos",
+   "c": "geo",
+   "d": 2,
+   "q": "Where is the \"Sonoran Desert\" located?",
+   "a": "North America",
+   "w": [
+    "South America",
+    "Asia",
+    "Africa"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1a03hi7",
+   "c": "geo",
+   "d": 3,
+   "q": "In which country is Tallinn located?",
+   "a": "Estonia",
+   "w": [
+    "Finland",
+    "Sweden",
+    "Poland"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1x6qgvr",
+   "c": "history",
+   "d": 2,
+   "q": "What was the name of the chemical that was dropped on Vietnam during the Vietnam war?",
+   "a": "Agent Orange",
+   "w": [
+    "Phosgene",
+    "Mustard Gas",
+    "Hydrogen Cyanide"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1k1h6qy",
+   "c": "history",
+   "d": 2,
+   "q": "What year did the Boxing Day earthquake & tsunami occur in the Indian Ocean?",
+   "a": "2004",
+   "w": [
+    "2006",
+    "2008",
+    "2002"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-12ouchb",
+   "c": "history",
+   "d": 3,
+   "q": "Who was the first man to travel into outer space?",
+   "a": "Yuri Gagarin",
+   "w": [
+    "Virgil Ivan \"Gus\" Grissom",
+    "Neil Armstrong",
+    "Buzz Aldrin"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-p1jkr0",
+   "c": "history",
+   "d": 2,
+   "q": "The Thirty Years War ended with which treaty?",
+   "a": "Peace of Westphalia",
+   "w": [
+    "Treaty of Versailles",
+    "Treaty of Paris",
+    "Peace of Prague"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-csf1my",
+   "c": "history",
+   "d": 2,
+   "q": "Which of these founding fathers of the United States of America later became president?",
+   "a": "James Monroe",
+   "w": [
+    "Alexander Hamilton",
+    "Samuel Adams",
+    "Roger Sherman"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-1gjssjc",
+   "c": "history",
+   "d": 2,
+   "q": "What is the mnemonic device for remembering the fates of the wives of Henry VIII?",
+   "a": "Divorced, Beheaded, Died, Divorced, Beheaded, Survived",
+   "w": [
+    "Beheaded, Died, Divorced, Divorced, Beheaded, Survived",
+    "Died, Beheaded, Divorced, Beheaded, Survived, Divorced",
+    "Survived, Beheaded, Died, Divorced, Divorced, Beheaded"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-w5l1a6",
+   "c": "history",
+   "d": 3,
+   "q": "How many sonatas did Ludwig van Beethoven write?",
+   "a": "32",
+   "w": [
+    "50",
+    "31",
+    "21"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-ymfcsh",
+   "c": "sci",
+   "d": 3,
+   "q": "Which species of Brown Bear is not extinct?",
+   "a": "Syrian Brown Bear",
+   "w": [
+    "California Grizzly Bear",
+    "Atlas Bear",
+    "Mexican Grizzly Bear"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "p-21qzte",
+   "c": "sci",
+   "d": 3,
+   "q": "What is the scientific name of the cheetah?",
+   "a": "Acinonyx jubatus",
+   "w": [
+    "Panthera onca",
+    "Lynx rufus",
+    "Felis catus"
+   ],
+   "n": "",
+   "src": "opentdb",
+   "added": "2026-12-28"
   }
  ]
 };
